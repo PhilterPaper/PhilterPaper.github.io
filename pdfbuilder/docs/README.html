@@ -1,10 +1,9 @@
 <html>
 <head>
-<title>README for PDF::Builder</title>
-<link rel="stylesheet" href="../../resources/common.css">
+<title>README Markdown</title>
 <style>
+body { font-size: 12pt; }
 li { margin-top: 6pt; }
-h1 { text-align: center; }
 </style>
 </head>
 <body>
@@ -361,18 +360,19 @@ space at the top of a printed A4 page, or some wasted right margin on a printed
 Letter page, but it's better than having content cut off! It may also be
 satisfactory to leave sufficient <em>margins</em> around document content on standard
 US Letter <em>or</em> A4 media, with the following <strong>minimum</strong> margins (allowing
-3mm/.125" for paper handling, plus extra for media size differences):
-```
-bottom: 3mm = .125" = 9pt  (bottom same for all media)
-left:   3mm = .125" = 9pt  (left same for all media)</p>
+3mm/.125" for paper handling, plus extra for media size differences):</p>
 
-<p>A4 top:     21mm = .83" = 60pt (A4 taller than Letter) 
-Letter top: 3mm = .125" = 9pt</p>
+<pre><code>bottom: 3mm = .125" = 9pt  (bottom same for all media)
+left:   3mm = .125" = 9pt  (left same for all media)
 
-<p>Letter right:  9mm = .375" = 27pt (Letter wider than A4)
+A4 top:     21mm = .83" = 60pt (A4 taller than Letter) 
+Letter top: 3mm = .125" = 9pt
+
+Letter right:  9mm = .375" = 27pt (Letter wider than A4)
 A4 right:      3mm = .125" = 9pt
-```
-If not using the <em>Universal</em> size, you can choose <em>Letter</em> size, with an
+</code></pre>
+
+<p>If not using the <em>Universal</em> size, you can choose <em>Letter</em> size, with an
 extra-wide right margin of at least 27pt, or <em>A4</em> size media with an extra
 deep top margin of at least 60pt. In both cases, allow a minimum of 9pt for
 left and bottom margins, for paper-handling purposes. This should give you
